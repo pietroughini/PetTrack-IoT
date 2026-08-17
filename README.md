@@ -139,8 +139,3 @@ This project was developed by an international six-person team: **Emanuele Mosch
 
 **Pietro Ughini's main contribution** focused on hardware integration and prototyping, sensor-data acquisition and processing, communication between the Arduino and ESP32, accelerometer and environmental sensing, and LoRaWAN uplink/downlink implementation.
 
-This repository is a cleaned portfolio edition of the [original team repository](https://github.com/ema1709/IoT-project). Generated dependencies, local development files, and credentials have been removed.
-
-## License
-
-No open-source license is currently provided. All rights remain with the respective project contributors.
