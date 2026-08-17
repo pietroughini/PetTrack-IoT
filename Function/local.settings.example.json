@@ -1,0 +1,13 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "eventHubConnectionAppSetting": "replace_with_your_event_hub_connection_string",
+    "EVENT_HUB_NAME": "pettrack-telemetry",
+    "COSMOS_DB_ENDPOINT": "https://your-account.documents.azure.com:443/",
+    "COSMOS_DB_KEY": "replace_with_your_cosmos_key",
+    "DATABASE_ID": "IoTMessages",
+    "CONTAINER_ID": "DeviceData"
+  }
+}

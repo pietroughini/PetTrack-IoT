@@ -1,0 +1,24 @@
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+.expo/
+web-build/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+local.settings.json
+main/secrets.h
+
+# Logs and caches
+*.log
+.cache/
+coverage/
+*.tsbuildinfo
